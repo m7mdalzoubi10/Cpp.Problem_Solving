@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "bit++ problem\\x64\\Debug\\bit++ problem.obj",
+            "outputs": [
+                "bit++ problem\\x64\\Debug\\bit++ problem.cpp.obj.dt.module.json",
+                "bit++ problem\\x64\\Debug\\bit++ problem.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
