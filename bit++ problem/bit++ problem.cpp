@@ -32,7 +32,7 @@ int main() {
     string s;
     cin >> n;
 
-    if (1 <= n and n <= 10) {
+    if (1 <= n and n <= 150) {
 
         for (int i = 0; i < n; i++)
         {
