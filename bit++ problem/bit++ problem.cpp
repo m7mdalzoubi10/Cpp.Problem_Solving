@@ -47,5 +47,5 @@ int main() {
         cout << X;
 
     }
-    else cout << n;
+    else cout << "Wronge Number.";
 }
